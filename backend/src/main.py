@@ -77,5 +77,5 @@ if __name__ == "__main__":
         host=settings.backend_host,
         port=settings.backend_port,
         reload=False,
-        loop="asyncio",  # forces uvicorn to use the SelectorEventLoopPolicy our shim installed
+        loop="asyncio",
     )
